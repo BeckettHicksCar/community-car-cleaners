@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Community Car Cleaners</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#0f172a;
+color:white;
+}
+
+nav{
+background:#020617;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:2px solid #2563eb;
+}
+
+nav h2{
+margin:0;
+color:#3b82f6;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-size:16px;
+}
+
+.hero{
+padding:100px 20px;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url("https://images.unsplash.com/photo-1607863680198-23d4b2565df0");
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:20px;
+color:#cbd5f5;
+}
+
+.hero button{
+margin-top:25px;
+padding:15px 30px;
+font-size:18px;
+border:none;
+background:#2563eb;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+
+.hero button:hover{
+background:#1d4ed8;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:60px 20px;
+}
+
+.section-title{
+font-size:32px;
+margin-bottom:30px;
+border-bottom:3px solid #2563eb;
+display:inline-block;
+padding-bottom:5px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.service-card{
+background:#1e293b;
+padding:25px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,.4);
+}
+
+.service-card h3{
+color:#3b82f6;
+margin-top:0;
+}
+
+.booking{
+background:#020617;
+padding:60px 20px;
+}
+
+.booking form{
+max-width:600px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input, select, textarea{
+padding:12px;
+border-radius:6px;
+border:none;
+font-size:16px;
+}
+
+button.submit{
+background:#2563eb;
+color:white;
+font-size:18px;
+padding:14px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.contact{
+text-align:center;
+padding:60px 20px;
+background:#020617;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#010409;
+color:#9ca3af;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Community Car Cleaners</h2>
+
+<div>
+<a href="#services">Services</a>
+<a href="#booking">Book</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+<h1>Professional Auto Detailing</h1>
+<p>Keeping Your Ride Pristine</p>
+<button onclick="document.getElementById('booking').scrollIntoView()">Book a Detail</button>
+</section>
+
+<div class="container">
+
+<h2 class="section-title" id="services">Services & Pricing</h2>
+
+<div class="services">
+
+<div class="service-card">
+<h3>Basic Exterior Detail</h3>
+<p><strong>$45</strong></p>
+<p>Exterior hand wash<br>Wheel & tire cleaning</p>
+</div>
+
+<div class="service-card">
+<h3>Basic Interior Detail</h3>
+<p><strong>$75</strong></p>
+<p>Vacuum<br>Seat & carpet cleaning<br>Interior wipe down</p>
+</div>
+
+<div class="service-card">
+<h3>Full Detail</h3>
+<p><strong>$100</strong></p>
+<p>Interior + Exterior Detail</p>
+</div>
+
+<div class="service-card">
+<h3>Add-On Services</h3>
+<p>Pet Hair Removal – $20<br>Wax Sealant Coating – $20</p>
+</div>
+
+<div class="service-card">
+<h3>Vehicle Size Upcharge</h3>
+<p>SUVs & Trucks – +$15<br>Vans – +$20</p>
+</div>
+
+</div>
+
+</div>
+
+<section class="booking" id="booking">
+
+<h2 class="section-title" style="text-align:center;">Book a Service</h2>
+
+<form action="mailto:becketthicks1776@gmail.com" method="post" enctype="text/plain">
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<select required>
+<option value="">Select Service</option>
+<option>Exterior Detail</option>
+<option>Interior Detail</option>
+<option>Full Detail</option>
+<option>Pet Hair Removal</option>
+<option>Wax Sealant</option>
+</select>
+
+<input type="date" required>
+
+<textarea placeholder="Vehicle Type / Notes"></textarea>
+
+<button class="submit">Submit Booking</button>
+
+</form>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p>📞 515-230-7240</p>
+<p>📧 becketthicks1776@gmail.com</p>
+<p>Facebook: Community Car Cleaners</p>
+
+</section>
+
+<footer>
+<p>© 2026 Community Car Cleaners</p>
+</footer>
+
+</body>
+</html>
